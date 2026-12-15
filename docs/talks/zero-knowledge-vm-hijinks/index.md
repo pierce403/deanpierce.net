@@ -23,6 +23,7 @@ This research thread explores Zero Knowledge Execution Environments—computing 
 ## Core Themes
 
 Across all presentations, the talks explore:
+
 - The evolution from Zero Knowledge Proofs through Gadgets and Circuits to full Virtual Machines
 - Privacy-preserving identity systems and governance mechanisms
 - Blockchain scaling through ZK rollups and ZkEVM
