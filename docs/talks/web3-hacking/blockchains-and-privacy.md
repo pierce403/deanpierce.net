@@ -1,10 +1,10 @@
 ---
-description: Data Privacy Summit at Lewis and Clark College
+description: Data Privacy Summit at Lewis & Clark College
 ---
 
 # Blockchains and Privacy
 
-Presented to law students at Lewis and Clark College during a data privacy summit, this talk addressed the emerging challenges in the legal space around blockchain technology and privacy threats.
+Presented to law students at Lewis & Clark College during a data privacy summit, this talk addressed the emerging challenges in the legal space around blockchain technology and privacy threats.
 
 ## Context
 

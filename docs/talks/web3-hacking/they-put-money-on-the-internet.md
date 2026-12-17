@@ -2,7 +2,7 @@
 description: BSides Portland 2019 - Intro to emerging smart contract threats
 ---
 
-# They Put Money on the Internet
+# They Put Money on the Internet!
 
 An introduction to emerging smart contract threats presented at BSides Portland in October 2019, with special emphasis on oracle manipulation vulnerabilities and economic attack vectors.
 
