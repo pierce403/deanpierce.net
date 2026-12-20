@@ -4,7 +4,7 @@ description: Build your own DEF CON Black Badge
 
 # DIY Black Badge
 
-Delivered at DEFCON 24 (2016)
+Presented as **How to Make Your Own DEF CON Black Badge** at DEF CON 24 in 2016.
 
 We made black badges for various years. I was mostly involved in acquiring some of the hard to get materials, like yellowcake etc.
 

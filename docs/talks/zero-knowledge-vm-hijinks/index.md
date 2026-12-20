@@ -16,7 +16,7 @@ This research thread explores Zero Knowledge Execution Environments—computing 
 
 - **BSides Portland (October 2023)**: Emphasized security and privacy applications for the infosec community, particularly Zero Knowledge Proof of Exploitability for automated bug triage and private bug markets
 
-- **Hushcon Seattle (December 2023)**: Explored automated bug markets, self-healing software supply chains, and addressed security community concerns about ZK ransomware scenarios
+- **HushCon Seattle (December 2023)**: Explored automated bug markets, self-healing software supply chains, and addressed security community concerns about ZK ransomware scenarios
 
 - **[ToorCamp (June 2024): Using ZKPs to Kill *all* the Bugs](using-zkps-to-kill-all-the-bugs.md)**: Explored proofs of exploitability, automated bug bounty triage, and economically backed software security claims
 

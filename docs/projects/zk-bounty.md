@@ -19,7 +19,7 @@ The ZK Bounty system enables:
 This research was presented across the [Zero Knowledge VM Hijinks series](/talks/zero-knowledge-vm-hijinks/):
 - ETH Portland 2023
 - BSides Portland 2023  
-- Hushcon Seattle 2023
+- HushCon Seattle 2023
 
 ## Status
 

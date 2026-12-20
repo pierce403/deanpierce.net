@@ -1,10 +1,10 @@
 ---
-description: DEFCON 22 - GSM Sniffing Tools
+description: DEF CON 22 - GSM Sniffing Tools
 ---
 
 # NSA Playset: GSM Sniffing
 
-Presented at DEFCON 22, this talk focused on TWILIGHTVEGETABLE, the NSA Playset's recreation of the NSA's GENESIS tool—a modified GSM handset designed to sniff and monitor cellular traffic.
+Presented at DEF CON 22, this talk focused on TWILIGHTVEGETABLE, the NSA Playset's recreation of the NSA's GENESIS tool—a modified GSM handset designed to sniff and monitor cellular traffic.
 
 ## Highlights
 

@@ -25,5 +25,5 @@ The project successfully recreated several tools from the ANT catalog at a fract
 
 ## Presentations
 
-The NSA Playset has been featured at major security conferences including ToorCamp, DEFCON, Black Hat, and Ruxcon. Use the navigation links to explore the individual talks and demonstrations.
+The NSA Playset has been featured at major security conferences including ToorCamp, DEF CON, Black Hat, and Ruxcon. Use the navigation links to explore the individual talks and demonstrations.
 

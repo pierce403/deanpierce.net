@@ -1,10 +1,10 @@
 ---
-description: Hushcon Seattle - December 2023
+description: HushCon Seattle - December 2023
 ---
 
 # Zero Knowledge VM Hijinks
 
-Presented at Hushcon Seattle 2023, this talk focused on security and privacy implications of ZK Virtual Machines, with particular emphasis on automated bug markets and self-healing software supply chains.
+Presented at HushCon Seattle 2023, this talk focused on security and privacy implications of ZK Virtual Machines, with particular emphasis on automated bug markets and self-healing software supply chains.
 
 ## Highlights
 

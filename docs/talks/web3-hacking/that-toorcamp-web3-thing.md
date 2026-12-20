@@ -1,13 +1,13 @@
 ---
-description: Toorcamp Web3 Hacking Workshop
+description: ToorCamp Web3 Hacking Workshop
 ---
 
-# That Toorcamp Web3 Thing
+# That ToorCamp Web3 Thing
 
-A Web3 hacking workshop delivered at Toorcamp, focusing on practical security testing of smart contracts and decentralized applications.
+A Web3 hacking workshop delivered at ToorCamp, focusing on practical security testing of smart contracts and decentralized applications.
 
 ## Context
 
-Toorcamp is a hacker camp held in the Pacific Northwest, providing an ideal environment for hands-on security research and education. This workshop covered Web3 hacking techniques tailored to the camp's technical audience of security researchers and hackers.
+ToorCamp is a hacker camp held in the Pacific Northwest, providing an ideal environment for hands-on security research and education. This workshop covered Web3 hacking techniques tailored to the camp's technical audience of security researchers and hackers.
 
 _Note: Slides for this presentation are currently unavailable._
